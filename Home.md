@@ -5,7 +5,7 @@ Here you'll find all the information and content regarding each of the sessions 
 ## Week 1: The Basics
 
 ### Session 1: Introduction to Programming (with Python)
-[Go to Session 1](https://github.com/Dyotson/START-Coding-in-3-Weeks/wiki/https://github.com/Dyotson/START-Coding-in-3-Weeks/wiki/Session-1-Introduction-to-Programming)
+[Go to Session 1](https://github.com/Dyotson/START-Coding-in-3-Weeks/wiki/Session-1-Introduction-to-Programming)
 
 ### Session 2: Git and GitHub
 [Go to Session 2](https://github.com/Dyotson/START-Coding-in-3-Weeks/wiki/Session-2-Git-and-GitHub)
